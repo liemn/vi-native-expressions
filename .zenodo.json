@@ -1,0 +1,33 @@
+{
+  "upload_type": "dataset",
+  "title": "Native Expressions: English to natural Vietnamese",
+  "description": "<p>1,399 everyday English expressions in 108 situations, each with IPA, the Vietnamese line a native speaker would naturally say instead, usage notes and a bilingual two-line dialogue. LLM-drafted, reviewed in an editorial queue.</p><p>Browse: <a href=\"https://byliem.com/native-expressions\">https://byliem.com/native-expressions</a></p>",
+  "creators": [
+    {
+      "name": "Liam",
+      "affiliation": "byliem.com"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Vietnamese",
+    "English",
+    "expressions",
+    "slang",
+    "parallel corpus"
+  ],
+  "language": "vie",
+  "related_identifiers": [
+    {
+      "identifier": "https://byliem.com/native-expressions",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/liemnguyendl/vi-native-expressions",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
