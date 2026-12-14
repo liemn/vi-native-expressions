@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Native Expressions: English to natural Vietnamese"
+type: dataset
+authors:
+  - name: "Liam (byliem.com)"
+license: CC-BY-4.0
+date-released: "2026-12-14"
+url: "https://byliem.com/native-expressions"
+repository: "https://huggingface.co/datasets/liemnguyendl/vi-native-expressions"
+repository-code: "https://github.com/liemn/vi-native-expressions"
+keywords: [vietnamese, english, expressions, slang, pragmatics]
