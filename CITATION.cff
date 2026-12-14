@@ -4,6 +4,7 @@ title: "Native Expressions: English to natural Vietnamese"
 type: dataset
 authors:
   - name: "Liam (byliem.com)"
+doi: "10.5281/zenodo.25181542"
 license: CC-BY-4.0
 date-released: "2026-12-14"
 url: "https://byliem.com/native-expressions"

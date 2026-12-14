@@ -23,6 +23,8 @@ configs:
 
 # Native Expressions: English phrases and what a Vietnamese speaker would say instead
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181542.svg)](https://doi.org/10.5281/zenodo.25181542)
+
 1,399 everyday English expressions grouped into 108 situations (agreeing, apologising, small talk, office politics, slang and more). Each one comes with its IPA, the Vietnamese line a native speaker would naturally say in the same moment (not a word-for-word translation), when to use it, when to avoid it, and a short two-line dialogue in both languages.
 
 Browse it as cards with audio at **https://byliem.com/native-expressions**. It is also the item pool behind the [Vietnamese AI Benchmark](https://huggingface.co/datasets/liemnguyendl/vietnamese-ai-benchmark) ([results](https://byliem.com/ai-models/vietnamese)).
@@ -60,6 +62,6 @@ Audio is not included.
 Data released under **CC BY 4.0**. Please credit and link the source:
 
 ```
-Liam (byliem.com). Native Expressions: English to natural Vietnamese. December 2026.
+Liam (byliem.com). Native Expressions: English to natural Vietnamese. December 2026. https://doi.org/10.5281/zenodo.25181542
 https://byliem.com/native-expressions
 ```
